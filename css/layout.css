@@ -1,0 +1,50 @@
+/* HEADER */
+.main-header {
+    border-bottom: 1px solid var(--border-soft);
+    padding: 20px 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* HERO */
+.hero {
+    padding: 100px 0 60px 0;
+}
+
+.hero-container {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+}
+
+/* MODULES */
+.modules {
+    padding: 60px 0;
+}
+
+.modules-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* FOOTER */
+.main-footer {
+    padding: 40px 0;
+    border-top: 1px solid var(--border-soft);
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}

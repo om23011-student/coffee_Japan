@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sobre mí — Yūgen Coffee</title>
+
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/profile.css">
+</head>
+<body>
+    <a href="../index.html" class="back-button" title="Volver al inicio">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+    </a>
+    <!-- HEADER IMAGEN -->
+    <section class="profile-hero">
+
+        <div class="profile-overlay">
+            <div class="profile-text">
+                <h1>Mi Viaje</h1>
+                <p>2026</p>
+            </div>
+
+            <div class="profile-avatar">
+                <img src="/media/imagenes/profile.jpg" alt="Perfil">
+            </div>
+        </div>
+
+    </section>
+
+
+    <section class="profile-nav">
+        <div class="container profile-nav-container">
+            <button class="profile-tab active" onclick="openTab(event, 'lista')">
+                <img src="/media/icons/libro-abierto.png" alt="">
+                <span>Lista</span>
+            </button>
+
+            <button class="profile-tab" onclick="openTab(event, 'multimedia')">
+                <span>Multimedia</span>
+            </button>
+
+            <button class="profile-tab" onclick="event, openTab(event, 'musica')">
+                <span>Música</span>
+            </button>
+        </div>
+    </section>
+
+    <section class="profile-content container">  
+        <div id="lista" class="tab-content active">
+            <div class="bento-grid">
+                <div class="yugen-card item-large">
+                    <span class="card-tag">Bitácora</span>
+                    <h3>My Finay Form</h3>
+                    <p>El diseño no es lo que ves, sino lo que permanece cuando el ruido desaparece. Finaly Form es un proyecto de crecimiento que debo atraversar,
+                        donde la evolución es un proceso constante de transformación. El ritmo tranquilo de la noche alienta mi aspiración de alcanzar
+                        lo que se me fue arrebatado. 
+                    </p>
+                    <cite>Diciembre 2025</cite>
+                </div>
+
+                <div class="yugen-card card-quote">
+                    <div class="quote-icon">“</div>
+                    <p>Hay algo más allá entre el cielo y el infierno....</p>
+                    <p>soy maldad postergada.</p>
+                    <cite>— Yūgen Ada</cite>
+                </div>
+
+                <div class="yugen-card">
+                    <h3>Yone</h3>
+                    <p>Una espada carga con el peso de mi pasado, la otra tiene la llave de mi futuro.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="multimedia" class="tab-content">
+            <div class="bento-grid">
+                <div class="yugen-card card-image">
+                    <img src="/media/imagenes/render1.jpg" alt="Visual 01">
+                    <div class="image-overlay">
+                        <span>Texturas & Sombras</span>
+                    </div>
+                </div>
+
+                <div class="yugen-card card-image item-tall">
+                    <img src="/media/imagenes/render2.jpg" alt="Visual 02">
+                    <div class="image-overlay">
+                        <span>Perspectiva Vertical</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="musica" class="tab-content">
+            <div class="bento-grid">
+                <div class="yugen-card card-audio item-wide">
+                    <div class="audio-info">
+                        <h3>Heavy Rotation</h3>
+                        <p>Lo que suena en el estudio mientras programo.</p>
+                    </div>
+                    <div class="iframe-container">
+                        <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/7LPGJhkRDEW6KopWhD8DbX?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <div class="yugen-card card-video">
+                    <div class="iframe-container">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/F5tSoaJ93ac?si=Mk2CxpUowG9aEBkD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-meta">Visuals & Lofi</div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <script>
+        function openTab(evt, tabName) {
+            // Ocultar todos los contenidos
+            const tabContents = document.getElementsByClassName("tab-content");
+            for (let i = 0; i < tabContents.length; i++) {
+                tabContents[i].classList.remove("active");
+            }
+
+            // Quitar la clase active de todos los botones
+            const tabs = document.getElementsByClassName("profile-tab");
+            for (let i = 0; i < tabs.length; i++) {
+                tabs[i].classList.remove("active");
+            }
+
+            // Mostrar el actual y añadir clase active al botón
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+
+</body>
+</html>

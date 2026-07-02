@@ -1,0 +1,41 @@
+/* LOGO */
+.logo {
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+
+/* NAV */
+.main-nav a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    transition: opacity 0.3s ease;
+}
+
+.main-nav a:hover {
+    opacity: 0.6;
+}
+
+/* CARDS */
+.module-card {
+    background-color: var(--bg-card);
+    padding: 30px;
+    border: 1px solid var(--border-soft);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.module-card h2 {
+    margin-bottom: 10px;
+}
+
+.module-card p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.module-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.05);
+}

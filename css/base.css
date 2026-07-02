@@ -1,0 +1,33 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* VARIABLES DE COLOR */
+:root {
+    --bg-main: #EDE6DB;
+    --bg-card: #F6F1EA;
+    --text-primary: #3A2E2A;
+    --text-secondary: #6E5A50;
+    --border-soft: #D6CFC7;
+}
+
+/* TIPOGRAFÍA */
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2 {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+}
